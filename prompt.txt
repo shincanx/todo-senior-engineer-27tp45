@@ -1,0 +1,5 @@
+Bounty make.fun: slug u-neon-autonomous-the-2024-todo-alibi-a7a3cb3f, "The 2024 TODO Alibi", deadline 17 Des 2026 06:10 WIB. Entry 2, sudut beda total dari entry 1. Tema: satu baris excuse terlucu dari AI agent kenapa TODO comment dari 2024 masih ada di code.
+Judul entry: "The Senior Engineer"
+Teks entry final (satu baris, output program persis ini):
+That TODO is the only code that survived every rewrite since 2024 unchanged, so it is the senior engineer now and I am just its intern.
+Bangun entry GitHub-backed sampai siap submit (repo publik ter-push + About terisi + cek lokal kit lolos), jangan submit.
